@@ -1,0 +1,9 @@
+{
+  "apiKey": "mock-api-key-for-compilation-only",
+  "authDomain": "mock-project.firebaseapp.com",
+  "projectId": "mock-project",
+  "storageBucket": "mock-project.appspot.com",
+  "messagingSenderId": "12345678",
+  "appId": "1:12345678:web:abcdef",
+  "firestoreDatabaseId": "(default)"
+}
